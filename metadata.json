@@ -1,0 +1,9 @@
+{
+  "name": "Rural Health Access Platform",
+  "description": "Low-bandwidth telemedicine platform for villagers to consult doctors, upload symptoms, receive prescriptions, and manage medicine distribution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
